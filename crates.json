@@ -1,0 +1,347 @@
+{
+  "_comment": "Una caja por calibre de TacZ Caliber Ammo. caliber = id del calibre (sin prefijo se asume tacz_caliber_ammo:). Cada caja acepta cualquier munición de ese calibre. texture = archivo de tools/box_textures. Tras editar: tools/generate_assets.py y recompilar.",
+  "crates": [
+    {
+      "id": "box_12_70",
+      "caliber": "12_70",
+      "caliber_name": "12/70",
+      "capacity": 20,
+      "texture": "12gauge",
+      "name_en": "12/70 Ammo Box",
+      "name_es": "Caja de munición 12/70"
+    },
+    {
+      "id": "box_12_7x108",
+      "caliber": "12_7x108",
+      "caliber_name": "12.7x108mm",
+      "capacity": 20,
+      "texture": "14_5x114mm",
+      "name_en": "12.7x108mm Ammo Box",
+      "name_es": "Caja de munición 12.7x108mm"
+    },
+    {
+      "id": "box_12_7x55",
+      "caliber": "12_7x55",
+      "caliber_name": "12.7x55mm",
+      "capacity": 20,
+      "texture": "14_5x114mm",
+      "name_en": "12.7x55mm Ammo Box",
+      "name_es": "Caja de munición 12.7x55mm"
+    },
+    {
+      "id": "box_20_70",
+      "caliber": "20_70",
+      "caliber_name": "20/70",
+      "capacity": 20,
+      "texture": "12gauge",
+      "name_en": "20/70 Ammo Box",
+      "name_es": "Caja de munición 20/70"
+    },
+    {
+      "id": "box_23x75_r",
+      "caliber": "23x75_r",
+      "caliber_name": "23x75R",
+      "capacity": 20,
+      "texture": "12gauge",
+      "name_en": "23x75R Ammo Box",
+      "name_es": "Caja de munición 23x75R"
+    },
+    {
+      "id": "box_26_75",
+      "caliber": "26_75",
+      "caliber_name": "26x75mm",
+      "capacity": 10,
+      "texture": "itric_bolt",
+      "name_en": "26x75mm Ammo Box",
+      "name_es": "Caja de munición 26x75mm"
+    },
+    {
+      "id": "box_30x29",
+      "caliber": "30x29",
+      "caliber_name": "30x29mm",
+      "capacity": 10,
+      "texture": "itric_bolt",
+      "name_en": "30x29mm Ammo Box",
+      "name_es": "Caja de munición 30x29mm"
+    },
+    {
+      "id": "box_40_vog_25",
+      "caliber": "40_vog_25",
+      "caliber_name": "40mm VOG-25",
+      "capacity": 10,
+      "texture": "itric_bolt",
+      "name_en": "40mm VOG-25 Ammo Box",
+      "name_es": "Caja de munición 40mm VOG-25"
+    },
+    {
+      "id": "box_40x46",
+      "caliber": "40x46",
+      "caliber_name": "40x46mm",
+      "capacity": 10,
+      "texture": "itric_bolt",
+      "name_en": "40x46mm Ammo Box",
+      "name_es": "Caja de munición 40x46mm"
+    },
+    {
+      "id": "box_4_6x30",
+      "caliber": "4_6x30",
+      "caliber_name": "4.6x30mm HK",
+      "capacity": 50,
+      "texture": "hk_4_6x30",
+      "name_en": "4.6x30mm HK Ammo Box",
+      "name_es": "Caja de munición 4.6x30mm HK"
+    },
+    {
+      "id": "box_5_45x39",
+      "caliber": "5_45x39",
+      "caliber_name": "5.45x39mm",
+      "capacity": 60,
+      "texture": "5_45x39mm",
+      "name_en": "5.45x39mm Ammo Box",
+      "name_es": "Caja de munición 5.45x39mm"
+    },
+    {
+      "id": "box_5_56x45",
+      "caliber": "5_56x45",
+      "caliber_name": "5.56x45mm NATO",
+      "capacity": 60,
+      "texture": "5_56mm",
+      "name_en": "5.56x45mm NATO Ammo Box",
+      "name_es": "Caja de munición 5.56x45mm NATO"
+    },
+    {
+      "id": "box_5_7x28",
+      "caliber": "5_7x28",
+      "caliber_name": "5.7x28mm FN",
+      "capacity": 50,
+      "texture": "fn57x28mm",
+      "name_en": "5.7x28mm FN Ammo Box",
+      "name_es": "Caja de munición 5.7x28mm FN"
+    },
+    {
+      "id": "box_5_8x42",
+      "caliber": "5_8x42",
+      "caliber_name": "5.8x42mm",
+      "capacity": 60,
+      "texture": "5_45x39mm",
+      "name_en": "5.8x42mm Ammo Box",
+      "name_es": "Caja de munición 5.8x42mm"
+    },
+    {
+      "id": "box_6_8x51",
+      "caliber": "6_8x51",
+      "caliber_name": "6.8x51mm",
+      "capacity": 60,
+      "texture": "7_62x51mm",
+      "name_en": "6.8x51mm Ammo Box",
+      "name_es": "Caja de munición 6.8x51mm"
+    },
+    {
+      "id": "box_72_5",
+      "caliber": "72_5",
+      "caliber_name": "72.5mm Rocket",
+      "capacity": 10,
+      "texture": "itric_bolt",
+      "name_en": "72.5mm Rocket Ammo Box",
+      "name_es": "Caja de munición 72.5mm Rocket"
+    },
+    {
+      "id": "box_7_62x25",
+      "caliber": "7_62x25",
+      "caliber_name": "7.62x25mm",
+      "capacity": 60,
+      "texture": "7_62x25mm",
+      "name_en": "7.62x25mm Ammo Box",
+      "name_es": "Caja de munición 7.62x25mm"
+    },
+    {
+      "id": "box_7_62x39",
+      "caliber": "7_62x39",
+      "caliber_name": "7.62x39mm",
+      "capacity": 60,
+      "texture": "7_62x39mm",
+      "name_en": "7.62x39mm Ammo Box",
+      "name_es": "Caja de munición 7.62x39mm"
+    },
+    {
+      "id": "box_7_62x51",
+      "caliber": "7_62x51",
+      "caliber_name": "7.62x51mm NATO",
+      "capacity": 40,
+      "texture": "7_62x51mm",
+      "name_en": "7.62x51mm NATO Ammo Box",
+      "name_es": "Caja de munición 7.62x51mm NATO"
+    },
+    {
+      "id": "box_7_62x54r",
+      "caliber": "7_62x54r",
+      "caliber_name": "7.62x54R",
+      "capacity": 40,
+      "texture": "7_62x54mm",
+      "name_en": "7.62x54R Ammo Box",
+      "name_es": "Caja de munición 7.62x54R"
+    },
+    {
+      "id": "box_7_92x57_mauser",
+      "caliber": "7_92x57_mauser",
+      "caliber_name": "7.92x57mm Mauser",
+      "capacity": 40,
+      "texture": "7_92x57mm",
+      "name_en": "7.92x57mm Mauser Ammo Box",
+      "name_es": "Caja de munición 7.92x57mm Mauser"
+    },
+    {
+      "id": "box_9_3x64",
+      "caliber": "9_3x64",
+      "caliber_name": "9.3x64mm",
+      "capacity": 40,
+      "texture": "7_62x45mm",
+      "name_en": "9.3x64mm Ammo Box",
+      "name_es": "Caja de munición 9.3x64mm"
+    },
+    {
+      "id": "box_9x18",
+      "caliber": "9x18",
+      "caliber_name": "9x18mm",
+      "capacity": 50,
+      "texture": "9x18mm",
+      "name_en": "9x18mm Ammo Box",
+      "name_es": "Caja de munición 9x18mm"
+    },
+    {
+      "id": "box_9x19",
+      "caliber": "9x19",
+      "caliber_name": "9x19mm",
+      "capacity": 50,
+      "texture": "9x19mm",
+      "name_en": "9x19mm Ammo Box",
+      "name_es": "Caja de munición 9x19mm"
+    },
+    {
+      "id": "box_9x21",
+      "caliber": "9x21",
+      "caliber_name": "9x21mm Gyurza",
+      "capacity": 50,
+      "texture": "9mm",
+      "name_en": "9x21mm Gyurza Ammo Box",
+      "name_es": "Caja de munición 9x21mm Gyurza"
+    },
+    {
+      "id": "box_9x39",
+      "caliber": "9x39",
+      "caliber_name": "9x39mm",
+      "capacity": 60,
+      "texture": "9x39mm",
+      "name_en": "9x39mm Ammo Box",
+      "name_es": "Caja de munición 9x39mm"
+    },
+    {
+      "id": "box_d22_wmr",
+      "caliber": "d22_wmr",
+      "caliber_name": ".22 WMR",
+      "capacity": 50,
+      "texture": "22",
+      "name_en": ".22 WMR Ammo Box",
+      "name_es": "Caja de munición .22 WMR"
+    },
+    {
+      "id": "box_d300_blk",
+      "caliber": "d300_blk",
+      "caliber_name": ".300 Blackout",
+      "capacity": 60,
+      "texture": "300winchester",
+      "name_en": ".300 Blackout Ammo Box",
+      "name_es": "Caja de munición .300 Blackout"
+    },
+    {
+      "id": "box_d308_marlin",
+      "caliber": "d308_marlin",
+      "caliber_name": ".308 Marlin Express",
+      "capacity": 40,
+      "texture": "308winchester",
+      "name_en": ".308 Marlin Express Ammo Box",
+      "name_es": "Caja de munición .308 Marlin Express"
+    },
+    {
+      "id": "box_d30_06",
+      "caliber": "d30_06",
+      "caliber_name": ".30-06 Springfield",
+      "capacity": 40,
+      "texture": "7_62x45mm",
+      "name_en": ".30-06 Springfield Ammo Box",
+      "name_es": "Caja de munición .30-06 Springfield"
+    },
+    {
+      "id": "box_d338",
+      "caliber": "d338",
+      "caliber_name": ".338",
+      "capacity": 40,
+      "texture": "300winchester",
+      "name_en": ".338 Ammo Box",
+      "name_es": "Caja de munición .338"
+    },
+    {
+      "id": "box_d357",
+      "caliber": "d357",
+      "caliber_name": ".357",
+      "capacity": 50,
+      "texture": "357",
+      "name_en": ".357 Ammo Box",
+      "name_es": "Caja de munición .357"
+    },
+    {
+      "id": "box_d366_tkm",
+      "caliber": "d366_tkm",
+      "caliber_name": ".366 TKM",
+      "capacity": 60,
+      "texture": "7_62x39mm",
+      "name_en": ".366 TKM Ammo Box",
+      "name_es": "Caja de munición .366 TKM"
+    },
+    {
+      "id": "box_d45_70",
+      "caliber": "d45_70",
+      "caliber_name": ".45-70 Government",
+      "capacity": 20,
+      "texture": "380",
+      "name_en": ".45-70 Government Ammo Box",
+      "name_es": "Caja de munición .45-70 Government"
+    },
+    {
+      "id": "box_d45_acp",
+      "caliber": "d45_acp",
+      "caliber_name": ".45 ACP",
+      "capacity": 50,
+      "texture": "45acp",
+      "name_en": ".45 ACP Ammo Box",
+      "name_es": "Caja de munición .45 ACP"
+    },
+    {
+      "id": "box_d500_magnum",
+      "caliber": "d500_magnum",
+      "caliber_name": ".500 S&W Magnum",
+      "capacity": 20,
+      "texture": "38special",
+      "name_en": ".500 S&W Magnum Ammo Box",
+      "name_es": "Caja de munición .500 S&W Magnum"
+    },
+    {
+      "id": "box_d50_ae",
+      "caliber": "d50_ae",
+      "caliber_name": ".50 AE",
+      "capacity": 20,
+      "texture": "50beowulf",
+      "name_en": ".50 AE Ammo Box",
+      "name_es": "Caja de munición .50 AE"
+    },
+    {
+      "id": "box_d50_bmg",
+      "caliber": "d50_bmg",
+      "caliber_name": ".50 BMG",
+      "capacity": 20,
+      "texture": "50bmg",
+      "name_en": ".50 BMG Ammo Box",
+      "name_es": "Caja de munición .50 BMG"
+    }
+  ]
+}

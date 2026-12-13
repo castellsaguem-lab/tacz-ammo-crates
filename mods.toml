@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "TACZ Ammo Crates"
+description = '''
+Cajas de munición estilo Tarkov para TACZ + TacZ Caliber Ammo: una caja por calibre, que admite
+cualquier munición de ese calibre, se llena y vacía desde el inventario y de la que las armas recargan.
+'''
+
+[[dependencies.${mod_id}]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "tacz"
+mandatory = true
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "tacz_caliber_ammo"
+mandatory = true
+versionRange = "[0.6.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "tacz_ammo_crates:item/box_d300_blk"
+  }
+}
