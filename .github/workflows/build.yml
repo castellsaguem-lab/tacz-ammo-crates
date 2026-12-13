@@ -16,6 +16,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Organizar archivos (el repo esta plano)
+        run: |
+          shopt -s nullglob
+          J=src/main/java/com/taczammocrates
+          R=src/main/resources
+          A=$R/assets/tacz_ammo_crates
+          mkdir -p $J $R/META-INF $R/data/tacz_ammo_crates $A/lang $A/models/item $A/textures/item gradle/wrapper
+
+          for f in *.java; do mv -f "$f" $J/; done
+          for f in box_*.json; do mv -f "$f" $A/models/item/; done
+          for f in box_*.png; do mv -f "$f" $A/textures/item/; done
+          for f in en_us.json es_es.json; do mv -f "$f" $A/lang/; done
+          for f in crates.json; do mv -f "$f" $R/data/tacz_ammo_crates/; done
+          for f in mods.toml; do mv -f "$f" $R/META-INF/; done
+          for f in pack.mcmeta; do mv -f "$f" $R/; done
+          for f in gradle-wrapper.jar gradle-wrapper.properties; do mv -f "$f" gradle/wrapper/; done
+
+          echo "Archivos en src: $(find src -type f | wc -l)"
+          ls -la gradle/wrapper $J
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
